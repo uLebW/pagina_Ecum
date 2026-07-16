@@ -1,0 +1,24 @@
+
+
+.scroll{
+    overflow-x: auto;
+    whitespace: nowrap;
+    width: 100%;
+
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    ion-segment{
+        display: inline-flex;
+        justify-content: flex-start;
+        width: auto;
+    }
+
+    ion-segment-button{
+        display: inline-block;
+        min-width: 100px;
+        flex: initial;
+    }
+}
