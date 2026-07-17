@@ -14,7 +14,7 @@
 
     <ion-row>
       <ion-col class="scroll">
-        <ion-segment value="pizza" (ionChange)="segmentChanged($event)">
+        <ion-segment (ionChange)="segmentChanged($event)">
           <ion-segment-button *ngFor="let cat of categorias" value="{{cat}}">
             <ion-label>{{cat}}</ion-label>
           </ion-segment-button>
