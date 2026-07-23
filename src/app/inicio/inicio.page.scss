@@ -18,7 +18,7 @@
     --background: rgba(54, 90, 187, 0.212);
     border-radius: 4px;
 
-    ion-segment-button{
+    ion-segment-button {
         --indicator-color: rgb(124, 238, 194);
         color: antiquewhite;
     }
@@ -38,4 +38,10 @@
     ion-card-title {
         color: rgba(245, 211, 211, 0.562);
     }
+}
+
+@keyframes slide-top{0%{transform:translateY(-100px)}100%{transform:translateY(0)}}
+.slide-top {
+    animation: slide-top .5s cubic-bezier(.25, .46, .45, .94) both
+    
 }

@@ -1,8 +1,3 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>profile</ion-title>
-  </ion-toolbar>
-</ion-header>
 
 <ion-content [fullscreen]="true">
   <div class="cubo">
@@ -13,25 +8,35 @@
         <ion-img alt="Aqui sexo" src="../assets/shapes.svg"></ion-img>
       </div>
 
-      <ion-item>
-        <ion-label>Input</ion-label>
-        <ion-input></ion-input>
+      <ion-item class="input" lines="none">
+        <ion-label position="stacked">Nombre de usuario</ion-label>
+        <ion-input type="text"></ion-input>
       </ion-item>
 
-      <h2> Direcciones</h2>
+      <div class="addDirec">
+        <h2> Direcciones</h2>
+
+        <ion-button slot="end">
+          <ion-icon name="add"></ion-icon>
+        </ion-button>
+      </div>
 
       <div class="scroll">
 
         <ion-segment [scrollable]="true">
-          <ion-segment-button *ngFor="let direc of ea" >
-            <ion-card>
+          <ion-segment-button *ngFor="let direc of ea">
+            <ion-card class="cartaD">
               <ion-card-header>
-                <ion-card-subtitle>{{direc.pais}},{{direc.ciudad}}</ion-card-subtitle>
+                <ion-card-subtitle>
+
+                  <ion-text id="pais">{{direc.pais}}  </ion-text>
+                  <ion-text id="ciudad">{{direc.ciudad}}</ion-text>
+
+                </ion-card-subtitle>
               </ion-card-header>
               <ion-card-content>
-                <ion-text>
-                  {{direc.calle}} #{{direc.numero}}
-                </ion-text>
+                <ion-text id="calle">{{direc.calle}}  </ion-text>
+                <ion-text id="numero">#{{direc.numero || direc.numInterno}}</ion-text>
               </ion-card-content>
             </ion-card>
           </ion-segment-button>
@@ -43,20 +48,20 @@
         Información
       </h2>
 
-      <div>
-        <ion-item>
-          <ion-label position="stacked">E-Mail</ion-label>
-          <ion-input  type="text"></ion-input>
-        </ion-item>
+
+      <ion-item class="input" lines="none">
+        <ion-label position="stacked">E-Mail</ion-label>
+        <ion-input type="text"></ion-input>
+      </ion-item>
 
 
-        <ion-item>
-          <ion-label position="stacked">E-Mail</ion-label>
-          <ion-input type="password">
-            <ion-input-password-toggle></ion-input-password-toggle>
-          </ion-input>
-        </ion-item>
-      </div>
+      <ion-item class="input" lines="none">
+        <ion-label position="stacked">E-Mail</ion-label>
+        <ion-input type="password">
+          <ion-input-password-toggle></ion-input-password-toggle>
+        </ion-input>
+      </ion-item>
+
 
     </div>
 

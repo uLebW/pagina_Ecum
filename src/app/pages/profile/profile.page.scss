@@ -1,22 +1,32 @@
-.cubo{
+@import "compass-mixins/lib/compass";
+
+@import url(https://fonts.googleapis.com/css?family=Open+Sans:400,700,600,300,800);
+
+.cubo {
     display: flex;
-    background-color: green;
+    background-color: #1e222b;
     align-items: center;
-    justify-self: center;
+    justify-items: center;
     height: 100%;
     width: 100%;
 }
 
-.imagenPef{
+.imagenPef {
     display: flex;
     justify-self: center;
     padding-bottom: 30px;
+    padding-top: 30px;
 }
 
-.listado{
+.listado {
+    justify-items: center;
     display: grid;
     grid-template-rows: fit-content(80%);
-    margin:20px;
+    margin: 20px;
+    background-color: rgba(75, 134, 230, 0.24);
+    border-radius: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
 }
 
 .scroll {
@@ -29,4 +39,51 @@
         width: 10em;
         overflow: auto;
     }
+}
+
+.input {
+    border-radius: 50px;
+    box-shadow: inset;
+    padding: 10px;
+    width: 80%;
+    --background: rgba(29, 34, 43, 0.76);
+
+}
+
+.addDirec{
+    display: grid;
+    grid-column: 1/2;
+}
+
+.cartaD{
+    display: grid;
+    grid-template-areas: 
+    "a" "b"
+    "c" "d";
+
+    --background:  rgba(29, 34, 43, 0.76);
+    color: antiquewhite;
+    ion-card-subtitle{
+        color: antiquewhite;
+    }
+}
+
+#pais{
+    grid-area: a;
+
+}
+
+#ciudad{
+    grid-area: b;
+
+}
+
+#calle{
+    grid-area: c;
+
+}
+
+#numero{
+    grid-area: d;
+
 }
