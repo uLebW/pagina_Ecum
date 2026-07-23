@@ -1,5 +1,5 @@
 
-<ion-content [fullscreen]="true">
+<ion-content [fullscreen]="true" class="background">
 
   <ion-header>
     <ion-toolbar>
@@ -14,8 +14,8 @@
 
     <ion-row>
       <ion-col class="scroll">
-        <ion-segment (ionChange)="segmentChanged($event)">
-          <ion-segment-button *ngFor="let cat of categorias" value="{{cat}}">
+        <ion-segment [scrollable]="true" (ionChange)="segmentChanged($event)" class="segmento">
+          <ion-segment-button *ngFor="let cat of categorias" value="{{cat}}" class="botonCategoria">
             <ion-label>{{cat}}</ion-label>
           </ion-segment-button>
         </ion-segment>
@@ -24,8 +24,8 @@
 
 
     <ion-row>
-      <ion-col size="auto" *ngFor="let item of items" (click)="goToDetalle(item)">
-        <ion-card >
+      <ion-col class="Cartas" *ngFor="let item of items" (click)="goToDetalle(item)">
+        <ion-card class="Objetos">
           <img [src]="item.Imagen" />
           <ion-card-header>
             <ion-card-title>{{item.Producto}}</ion-card-title>

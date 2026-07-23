@@ -1,24 +1,41 @@
+.background {
+    --background: #1e222b;
+}
 
-
-.scroll{
+.scroll {
     overflow-x: auto;
-    whitespace: nowrap;
     width: 100%;
 
 
     &::-webkit-scrollbar {
-        display: none;
+        display: block;
+        width: 10em;
+        overflow: auto;
     }
+}
 
-    ion-segment{
-        display: inline-flex;
-        justify-content: flex-start;
-        width: auto;
-    }
+.segmento {
+    --background: rgba(54, 90, 187, 0.212);
+    border-radius: 4px;
 
     ion-segment-button{
-        display: inline-block;
-        min-width: 100px;
-        flex: initial;
+        --indicator-color: rgb(124, 238, 194);
+        color: antiquewhite;
+    }
+}
+
+.Cartas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.Objetos {
+    --background: rgba(75, 134, 230, 0.24);
+
+    ion-card-subtitle,
+    ion-card-title {
+        color: rgba(245, 211, 211, 0.562);
     }
 }
