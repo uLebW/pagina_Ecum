@@ -5,16 +5,25 @@
 </ion-header>
 
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">MisPedidos</ion-title>
-    </ion-toolbar>
-  </ion-header>
 
+  <div class="base">
 
-  <span>
-    <input class="clean-slide" id="weight" type="text" placeholder="Go ahead and lie" /><label
-      for="weight">Weight</label>
-  </span>
+    <div class="card-horz" *ngFor="let item of items">
+    <div class="card-horz__img">
+      <img [src]="item.Imagen" alt="Card image">
+    </div>
+  
+    <main>
+      <div class="card-horz__titledesc">
+        <h2>{{item.Producto}}</h2>
+        <p>{{item.Estado}}</p>
+      </div>
+
+      <button type="button" class="card-horz__btn" disabled>{{item.Precio}}</button>
+    </main>
+  </div>
+
+  </div>
+  
 
 </ion-content>
